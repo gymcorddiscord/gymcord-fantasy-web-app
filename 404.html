@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gymcord Fantasy has moved</title>
+<link rel="canonical" href="https://gymcorddiscord.github.io/fantasy/">
+<script>
+  // Keep the rest of the address, so invite links and logins still work.
+  var rest = location.pathname.replace(/^\/gymcord-fantasy-web-app\/?/, '');
+  // Only the test site has its own folder. Old file addresses go to the start page.
+  var folder = /^beta(\/|$)/.test(rest) ? 'beta/' : '';
+  location.replace('/fantasy/' + folder + location.search + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://gymcorddiscord.github.io/fantasy/"></noscript>
+<style>body{font:16px/1.5 system-ui,sans-serif;margin:3rem auto;max-width:32rem;padding:0 1rem}</style>
+</head>
+<body>
+  <p>Gymcord Fantasy has moved to <a href="https://gymcorddiscord.github.io/fantasy/">gymcorddiscord.github.io/fantasy</a>.</p>
+</body>
+</html>
